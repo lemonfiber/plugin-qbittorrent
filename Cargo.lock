@@ -867,7 +867,7 @@ dependencies = [
 
 [[package]]
 name = "qbittorrent-adapter"
-version = "0.19.1"
+version = "0.19.2"
 dependencies = [
  "async-trait",
  "axum",
